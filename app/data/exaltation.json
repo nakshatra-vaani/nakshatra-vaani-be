@@ -1,0 +1,11 @@
+{
+  "Sun":       {"exaltation": "Aries",      "debilitation": "Libra"},
+  "Moon":      {"exaltation": "Taurus",     "debilitation": "Scorpio"},
+  "Mars":      {"exaltation": "Capricorn",  "debilitation": "Cancer"},
+  "Mercury":   {"exaltation": "Virgo",      "debilitation": "Pisces"},
+  "Jupiter":   {"exaltation": "Cancer",     "debilitation": "Capricorn"},
+  "Venus":     {"exaltation": "Pisces",     "debilitation": "Virgo"},
+  "Saturn":    {"exaltation": "Libra",      "debilitation": "Aries"},
+  "Rahu":      {"exaltation": ["Taurus", "Gemini"],       "debilitation": ["Scorpio", "Sagittarius"]},
+  "Ketu":      {"exaltation": ["Scorpio", "Sagittarius"], "debilitation": ["Taurus", "Gemini"]}
+}

@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+swisseph
+requests
+pyswisseph
+pydantic
+python-dotenv
+pytest
+redis>=4.0.0
+pymongo
+geopy
+timezonefinder
+pytz
+tzdata
+fpdf2

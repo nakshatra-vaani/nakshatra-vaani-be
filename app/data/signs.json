@@ -1,0 +1,14 @@
+{
+  "Aries":     {"lord": "Mars", "element": "Fire", "quality": "Cardinal"},
+  "Taurus":    {"lord": "Venus", "element": "Earth", "quality": "Fixed"},
+  "Gemini":    {"lord": "Mercury", "element": "Air", "quality": "Dual"},
+  "Cancer":    {"lord": "Moon", "element": "Water", "quality": "Cardinal"},
+  "Leo":       {"lord": "Sun", "element": "Fire", "quality": "Fixed"},
+  "Virgo":     {"lord": "Mercury", "element": "Earth", "quality": "Dual"},
+  "Libra":     {"lord": "Venus", "element": "Air", "quality": "Cardinal"},
+  "Scorpio":   {"lord": "Mars", "element": "Water", "quality": "Fixed"},
+  "Sagittarius":{"lord": "Jupiter", "element": "Fire", "quality": "Dual"},
+  "Capricorn": {"lord": "Saturn", "element": "Earth", "quality": "Cardinal"},
+  "Aquarius":  {"lord": "Saturn", "element": "Air", "quality": "Fixed"},
+  "Pisces":    {"lord": "Jupiter", "element": "Water", "quality": "Dual"}
+}

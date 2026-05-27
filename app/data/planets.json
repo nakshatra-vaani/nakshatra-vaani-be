@@ -1,0 +1,74 @@
+{
+  "Sun": {
+    "nature": "Malefic",
+    "element": "Fire",
+    "owns": ["Leo"],
+    "friends": ["Moon", "Mars", "Jupiter"],
+    "enemies": ["Venus", "Saturn"],
+    "neutral": ["Mercury"]
+  },
+  "Moon": {
+    "nature": "Benefic",
+    "element": "Water",
+    "owns": ["Cancer"],
+    "friends": ["Sun", "Mercury"],
+    "enemies": [],
+    "neutral": ["Mars", "Jupiter", "Venus", "Saturn"]
+  },
+  "Mars": {
+    "nature": "Malefic",
+    "element": "Fire",
+    "owns": ["Aries", "Scorpio"],
+    "friends": ["Sun", "Moon", "Jupiter"],
+    "enemies": ["Mercury"],
+    "neutral": ["Venus", "Saturn"]
+  },
+  "Mercury": {
+    "nature": "Benefic",
+    "element": "Earth",
+    "owns": ["Gemini", "Virgo"],
+    "friends": ["Sun", "Venus"],
+    "enemies": ["Moon"],
+    "neutral": ["Mars", "Jupiter", "Saturn"]
+  },
+  "Jupiter": {
+    "nature": "Benefic",
+    "element": "Ether",
+    "owns": ["Sagittarius", "Pisces"],
+    "friends": ["Sun", "Moon", "Mars"],
+    "enemies": ["Venus", "Mercury"],
+    "neutral": ["Saturn"]
+  },
+  "Venus": {
+    "nature": "Benefic",
+    "element": "Water",
+    "owns": ["Taurus", "Libra"],
+    "friends": ["Mercury", "Saturn"],
+    "enemies": ["Sun", "Moon"],
+    "neutral": ["Mars", "Jupiter"]
+  },
+  "Saturn": {
+    "nature": "Malefic",
+    "element": "Air",
+    "owns": ["Capricorn", "Aquarius"],
+    "friends": ["Mercury", "Venus"],
+    "enemies": ["Sun", "Moon"],
+    "neutral": ["Mars", "Jupiter"]
+  },
+  "Rahu": {
+    "nature": "Malefic",
+    "element": "Air",
+    "owns": ["Aquarius"],
+    "friends": ["Venus", "Mercury", "Saturn"],
+    "enemies": ["Sun", "Moon", "Mars"],
+    "neutral": ["Jupiter"]
+  },
+  "Ketu": {
+    "nature": "Malefic",
+    "element": "Fire",
+    "owns": ["Scorpio"],
+    "friends": ["Mars", "Jupiter", "Saturn"],
+    "enemies": ["Mercury", "Venus"],
+    "neutral": ["Sun", "Moon"]
+  }
+}
